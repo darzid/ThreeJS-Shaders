@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three.js — Church</title>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.183.2/build/three.module.min.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.183.2/examples/jsm/"
+      }
+    }
+  </script>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #fff; overflow: hidden; }
+    canvas { display: block; width: 100vw; height: 100vh; }
+   
+    #ui { position: absolute; top: 10px; left: 10px; color: white; background: rgba(0,0,0,0.8); padding: 15px; border-radius: 8px; width: 200px; font-size: 13px; }
+    #ui input[type="range"] { width: 100%; }
+  </style>
+</head>
+<body>
+	<div id="ui">
+    <label>Amplitude <span id="ampVal">0.2</span></label>
+    <input type="range" id="amplitude" min="0" max="0.5" step="0.01" value="0.2">
+    <label>Speed <span id="spdVal">1.0</span></label>
+    <input type="range" id="speed" min="0" max="30" step="0.1" value="1">
+    <label>Color Intensity <span id="colVal">0.5</span></label>
+    <input type="range" id="colorIntensity" min="0" max="1" step="0.01" value="0.5">
+</div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
